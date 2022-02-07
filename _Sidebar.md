@@ -20,11 +20,11 @@
 
 # Sprints
 
-* [Lundi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Lundi)
-* [Mardi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Mardi)
-* [Mecredi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Mercredi)
-* [Jeudi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Jeudi)
-* [Vendredi](https://github.com/ReseauEntrepriseB/Rapports/wiki/Vendredi)
+* [Lundi]()
+* [Mardi]()
+* [Mecredi]()
+* [Jeudi]()
+* [Vendredi]()
 
 # Organisations et groupes
 
