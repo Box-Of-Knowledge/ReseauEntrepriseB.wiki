@@ -13,27 +13,27 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 # Membres : 
 
-ANTOONS	Miguel
-BAUCHAU	Louis
-BEN-TAHRI Merwane
-BRILLE Aurélien
-BROGNIET Geoffrey
-CARLIER	Louis
-CRUZ Gabrielle
-DANLEE Maxime
-DAXHELET Nicolas
-DERWA Alexandre
-DIEUZEIDE Gaël
-EVERARD Matthew
-FAUCONNIER Christopher
-GRANDJEAN Cyril
-GRÉGOIRE Nathan
-JAUJATE OULDKHALA Ikram
-KHAZOUM	Noelle
-KINET Simon
-LAPRAILLE Alexis
-LIBOTTE	Saskia
-MONTALTO Logan
-SERVAIS	Quentin
-VOLONT Sébastien
-WAETERMANS Arnaud
+- ANTOONS Miguel
+- BAUCHAU Louis
+- BEN-TAHRI Merwane
+- BRILLE Aurélien
+- BROGNIET Geoffrey
+- CARLIER Louis
+- CRUZ Gabrielle
+- DANLEE Maxime
+- DAXHELET Nicolas
+- DERWA Alexandre
+- DIEUZEIDE Gaël
+- EVERARD Matthew
+- FAUCONNIER Christopher
+- GRANDJEAN Cyril
+- GRÉGOIRE Nathan
+- JAUJATE OULDKHALA Ikram
+- KHAZOUM Noelle
+- KINET Simon
+- LAPRAILLE Alexis
+- LIBOTTE Saskia
+- MONTALTO Logan
+- SERVAIS Quentin
+- VOLONT Sébastien
+- WAETERMANS Arnaud
