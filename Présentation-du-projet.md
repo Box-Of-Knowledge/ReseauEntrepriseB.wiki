@@ -1,4 +1,4 @@
-# Sujet
+# Enoncé
 Vous formez l’équipe d’administrateurs réseaux et systèmes d’une société qui propose des formations en ligne. Vous devez concevoir, installer, configurer, rendre accessible et protéger le réseau de votre entreprise en vous basant sur l’énoncé qui suit. 
 
 La société se trouve sur deux sites principaux, en France et au Canada. Il faudra assurer la connexion entre les deux sites et prévoir la possibilité que chaque site puisse travailler de manière autonome.
