@@ -1,5 +1,3 @@
-### US 1) [Inscription](https://trello.com/c/qrYvE9va)
-
 ## Importance : Très élevée
 
 - **US- 1** : `Inscription` : En tant que visiteur, j'ai la possibilité lors de ma visite sur le site, de
