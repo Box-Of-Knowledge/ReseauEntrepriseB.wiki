@@ -48,5 +48,3 @@ git push -u origin <nom_branche>
 
 
 ## Que mettre dans un commit: 
-
-[VOIR ICI dans notre wiki:  https://github.com/ematthewephec/ProjetIntegration/wiki/Devops](https://github.com/ematthewephec/ProjetIntegration/wiki/Devops)
