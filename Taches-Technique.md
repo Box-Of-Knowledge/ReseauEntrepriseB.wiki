@@ -47,12 +47,17 @@
 - **TT** : Création du DNS interne: [Lien Trello](https://trello.com/c/b3SMvxSt/29-création-du-dns-interne)
 - **TT** : AD-LDAP: [Lien Trello](https://trello.com/c/Nl3pwu2T/51-ad-ldap)
 - **TT** : Création du DNS externe: [Lien Trello](https://trello.com/c/BnxhDvpB/28-création-du-dns-externe)
+- **TT** : Création d'un DHCP: [Lien Trello](https://trello.com/c/9NMwWuvS/100-création-dun-dhcp)
 - **TT** : Création du NTP: [Lien Trello](https://trello.com/c/DKTpPCKi/92-création-du-ntp)
 - **TT** : Monitoring: [Lien Trello](https://trello.com/c/N1yozTNX/33-monitoring)
 - **TT** : Installation VM window: [Lien Trello](https://trello.com/c/93bz6QFj/95-installation-vm-window)
 - **TT** : Arborescence des fichiers: [Lien Trello](https://trello.com/c/IUdXCmOI/97-arborescence-fichier-pour-ladmin)
 - **TT** : Docker dans Proxmox: [Lien Trello](https://trello.com/b/ToYGNezL/box-of-knowledge)
 - **TT** : Définir utilisateur Proxmox: [Lien Trello](https://trello.com/c/BWJK7PCB/94-définir-profils-utilisateurs-proxmox)
+- **TT** : Mise en place de VLAN: [Lien Trello](https://trello.com/c/QyaMoMqT/102-mise-en-place-de-vlan)
+- **TT** : Mise en place de switch: [Lien Trello](https://trello.com/c/7YIPvBEM/103-mise-en-place-de-switch)
+- **TT** : Création d'une pool d'addressage: [Lien Trello](https://trello.com/c/qzhuG7GT/104-création-dune-pool-daddressage)
+- **TT** : Connectivité à internet: [Lien Trello](https://trello.com/c/RPzuyRk3/105-connectivité-à-internet)
 
 ## Importance : Elevée
 
