@@ -13,7 +13,6 @@
 # Backlog
 
 * [Users Stories](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Users-Stories)
-* [Description US](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Description-US)
 * [Tâches techniques](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Taches-Technique)
 * [API](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/API)
 
