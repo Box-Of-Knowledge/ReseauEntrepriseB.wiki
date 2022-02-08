@@ -1,0 +1,38 @@
+## Maria DB
+
+MariaDB est un système de gestion de base de données relationnelle totalement open source. Ce système a été créé par Michael Wideniussous en 2009 en tant que dérivé open source du logiciel MySQL. Il utilise le langage SQL afin de pouvoir ajouter, modifier et supprimer des données dans les tables. 
+
+### Avantages et Inconvénients
+
+| **Avantages**  | **Inconvénients** |
+| ------------- | ------------- |
+| Mises à jour fréquentes | Pas totalement compatible avec MySQL |
+| 100% Open source | Mise en cache pourrait être plus rapide |
+| Fonctionne avec de nombreux languages |  |
+| Bonnes performances | |
+| Fonctionnalités riches | |
+| Il utilise le language standard SQL | |
+
+## MYSQL
+
+Le système MySQL est très similaire à MariaDB, c'est à dire un système de base de données relationnel utilisant le langage SQL afin d'ajouter, modifier et supprimer des données. Il est distribué sous la licence GLP et sous une licence propriétaire.
+### Avantages et Inconvénients
+
+| **Avantages**  | **Inconvénients** |
+| ------------- | ------------- |
+| Base de donnée relationelle | Prévu pour fonctionner parfaitement avec PHP  |
+| Multi utilisateurs | Ne gère pas les requètes impriquées |
+| Multi plateforme | |
+| Il utilise le language standard SQL | |
+| Beaucoup de documentation + grande commmunautée ||
+
+## Mongo DB
+MongoDB (cela vient de l'anglais "humongous" qui peut être traduit en "énorme" ou "gigantesque") est un système de gestion de base de données orienté documents. Il ne nécessite aucun schéma prédéfini des données. Il fait partie des bases de données de type NoSQL et est écrit en language C++.
+
+### Avantages et Inconvénients
+
+| **Avantages**  | **Inconvénients** |
+| ------------- | ------------- |
+| Orienté document | Ne fonctionne pas avec un sytème de table |
+| Excellente performances | Nouveau language a apprendre |
+| Jystème de gestion en JSON |
