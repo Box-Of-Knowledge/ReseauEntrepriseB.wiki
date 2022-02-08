@@ -2,27 +2,51 @@
 
 ## Importance : Très élevée
 
-- **US- 1** : `Affichage de la mémoire` : En tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la RAM 
+- **US- 1** : `Inscription` : En tant que visiteur, j'ai la possibilité lors de ma visite sur le site, de
+me créer un compte afin d'accéder aux formations proposées.
 
-    description : [Lien Trello](https://trello.com/c/b2rCQEqa/45-affichage-de-la-m%C3%A9moire)
+    description : [Lien Trello](https://trello.com/c/qrYvE9va)
+
+Poids = 5h
+
+- **US- 2** : `Connexion` : ...
+
+    description : [Lien Trello](https://trello.com/c/JAWaOES8)
+
+Poids = 5h
+
+- **US- 3** : `Assister à une formation` : ...
+
+    description : [Lien Trello](https://trello.com/c/9p3YZcAe)
+
+Poids = 5h
+
+- **US- 4** : `Mettre une formation en ligne` : ...
+
+    description : [Lien Trello](https://trello.com/c/tdg0Diiv)
+
+Poids = 5h
+
+- **US- 5** : `Modification d'une formation` : En tant que formateur connecté, je souhaite pouvoir modifier une formation mise en ligne à partir de la page listant les formations disponible afin de pouvoir la modifier en cas d'erreur ou de mise à jour de celle-ci.
+
+    description : [Lien Trello](https://trello.com/c/Ztj5OpJS)
+
+Poids = 5h
+
+- **US- 6** : `Gérer son profil` : En tant qu'utilisateur connecté, j'ai accès à la gestion de mon profil afin de voir son adresse mail liée au compte, voir ses informations personnelles (Nom, prénom, date de naissance), voir son mot de passe, modifier son mot de passe, supprimer son compte.
+
+    description : [Lien Trello](https://trello.com/c/lKWiQodI)
+
+Poids = 5h
+
+- **US- 7** : `Faire le RGPD` : En tant que site web où des personnes physiques ont un accès, il se doit d'avoir un règlement, une charte de l'utilisation du site des données de l'utilisateur. Cette RGPD se doit d'être clair, net et précis, sans quiproquo ni erreurs quelconque tout en respectant la loi européenne.
+
+    description : [Lien Trello](https://trello.com/c/aDQXO2u2)
 
 Poids = 5h
 
 ## Importance : Elevée
-- **US- 1** : `Affichage de la mémoire` : En tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la RAM 
 
-    description : [Lien Trello](https://trello.com/c/b2rCQEqa/45-affichage-de-la-m%C3%A9moire)
-
-Poids = 5h
 ## Importance : Moyenne
-- **US- 1** : `Affichage de la mémoire` : En tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la RAM 
 
-    description : [Lien Trello](https://trello.com/c/b2rCQEqa/45-affichage-de-la-m%C3%A9moire)
-
-Poids = 5h
 ## Importance : Faible
-- **US- 1** : `Affichage de la mémoire` : En tant qu'utilisateur je souhaite obtenir à tout moment les informations liées à la RAM 
-
-    description : [Lien Trello](https://trello.com/c/b2rCQEqa/45-affichage-de-la-m%C3%A9moire)
-
-Poids = 5h
