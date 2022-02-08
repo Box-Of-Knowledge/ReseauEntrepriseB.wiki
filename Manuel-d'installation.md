@@ -1,0 +1,1 @@
+Page Manuel d'installation
