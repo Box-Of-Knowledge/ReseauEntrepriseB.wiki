@@ -29,10 +29,10 @@ Le deuxième s’est penché sur le site web et ses technologies. Ils ont décid
 
 ### Le Schéma logique : 
 
-![](https://i.goopics.net/g3qotu.jpg)
+![](https://i.goopics.net/prtdhs.png)
 
 ### Le Schéma physique : 
 
-![](https://i.goopics.net/wncy9m.jpg)
+![](https://i.goopics.net/pg6t2j.png)
 
 Nous avons terminé notre journée par trois réunions successives. Une entre nous pour mettre en commun nos activités. Une avec les professeurs pour leur faire part de notre travail concernant l’infrastructure en prenant notes des corrections à effectuer sur le schéma logique et physique et une dernière avec l’autre groupe pour comparer nos façons de travailler.
