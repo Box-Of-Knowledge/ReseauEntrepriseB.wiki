@@ -1,5 +1,7 @@
 # Box of Knoweldge:
 
+![](https://i.goopics.net/pqsyz9.jpg)
+
 # Enoncé
 Vous formez l’équipe d’administrateurs réseaux et systèmes d’une société qui propose des formations en ligne. Vous devez concevoir, installer, configurer, rendre accessible et protéger le réseau de votre entreprise en vous basant sur l’énoncé qui suit. 
 
