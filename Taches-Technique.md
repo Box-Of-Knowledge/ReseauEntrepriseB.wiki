@@ -14,6 +14,7 @@
 - **TT** : Sécurisation de la base de donnée: [Lien Trello](https://trello.com/c/51hiZuoz/87-sécurisation-bdd)
 - **TT** : mise en place du TLS: [Lien Trello](https://trello.com/c/rdifIyTH/89-mise-en-place-du-tls)
 - **TT** : Désactiver le mode root: [Lien Trello](https://trello.com/c/UL0WEgFT/96-désactiver-le-mode-root)
+- **TT** : Réplication et load balancing de la base de données: [Lien Trello](https://trello.com/c/ifeyN4Lo/99-réplication-et-load-balancing-de-la-base-de-données)
 
 ## Importance : Elevée
 
