@@ -45,6 +45,6 @@ PostgreSQL est un systèmes de gestion de base de données relationnelle et obje
 
 | **Avantages**  | **Inconvénients** |
 | ------------- | ------------- |
-| Orienté document | Ne fonctionne pas avec un sytème de table |
+| prise en charge de type de données avancées (JSON, array, paire clé valeur, adresse réseaux, données géométriques, etc) | Ne fonctionne pas avec un sytème de table |
 | Excellente performances | Nouveau language a apprendre |
 | Jystème de gestion en JSON |
