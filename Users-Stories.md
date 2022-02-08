@@ -7,19 +7,19 @@ me créer un compte afin d'accéder aux formations proposées.
 
 Poids = 5h
 
-- **US- 2** : `Connexion` : ... 
+- **US- 2** : `Connexion` : Description à ajouter
 
     description : [Lien Trello](https://trello.com/c/JAWaOES8)
 
 Poids = 5h
 
-- **US- 3** : `Assister à une formation` : ...
+- **US- 3** : `Assister à une formation` : Description à ajouter
 
     description : [Lien Trello](https://trello.com/c/9p3YZcAe)
 
 Poids = 5h
 
-- **US- 4** : `Mettre une formation en ligne` : ...
+- **US- 4** : `Mettre une formation en ligne` : Description à ajouter
 
     description : [Lien Trello](https://trello.com/c/tdg0Diiv)
 
