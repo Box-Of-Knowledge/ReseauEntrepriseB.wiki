@@ -1,1 +1,1 @@
-SLinter
+Slint
