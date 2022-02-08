@@ -20,11 +20,11 @@
 
 # Sprints
 
-* [Lundi]()
-* [Mardi]()
-* [Mecredi]()
-* [Jeudi]()
-* [Vendredi]()
+* [Lundi](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Lundi)
+* [Mardi](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Mardi)
+* [Mecredi](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Mercredi)
+* [Jeudi](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Jeudi)
+* [Vendredi](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Vendredi)
 
 # Organisations et groupes
 
