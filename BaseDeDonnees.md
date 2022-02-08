@@ -1,4 +1,4 @@
-# a faire
+# Comparaison des technologies
 ## Maria DB
 
 MariaDB est un système de gestion de base de données relationnelle totalement open source. Ce système a été créé par Michael Wideniussous en 2009 en tant que dérivé open source du logiciel MySQL. Il utilise le langage SQL afin de pouvoir ajouter, modifier et supprimer des données dans les tables. 
@@ -45,8 +45,14 @@ PostgreSQL est un systèmes de gestion de base de données relationnelle et obje
 
 | **Avantages**  | **Inconvénients** |
 | ------------- | ------------- |
-| prise en charge de type de données avancées (JSON, array, paire clé valeur, adresse réseaux, données géométriques, etc) | Ne fonctionne pas avec un sytème de table |
+| Prise en charge de type de données avancées (JSON, array, paire clé valeur, adresse réseaux, données géométriques, etc) | Ne fonctionne pas avec un sytème de table |
 | Excellentes performances du à sa légerté  | Pas le plus rapide |
 | Possibilité de répliquer la base de données et de faire du load balancing | Méthodes d'usage parfois complexe |
 | Intégration dans python en asynchrone |
-| Communauté active et diversifié |  
+| Communauté active et diversifié | 
+
+# Choix de technologie
+Notre choix s'est porté sur PostgreSQL. Le système convient parfaitement pour la gestion de donnée, il permet la redondance et le load balancing entre des bases de données répliquées. Nous avons également conscience des difficultés de prise en main de cette technologie. Cependant, les avantages de la prise en charge d'un spectre de type de données aussi vaste nous sera d'une grande aide.
+
+# Schéma Base de donnée
+![](https://i.imgur.com/JSroISu.png) 
