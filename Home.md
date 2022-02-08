@@ -12,3 +12,28 @@ Les deux sites possèdent un accès à Internet et offrent un portail d’accès
 Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent judicieuses. Ce sont ces initiatives qui feront la différence.
 
 # Membres : 
+
+ANTOONS	Miguel
+BAUCHAU	Louis
+BEN-TAHRI Merwane
+BRILLE Aurélien
+BROGNIET Geoffrey
+CARLIER	Louis
+CRUZ Gabrielle
+DANLEE Maxime
+DAXHELET Nicolas
+DERWA Alexandre
+DIEUZEIDE Gaël
+EVERARD Matthew
+FAUCONNIER Christopher
+GRANDJEAN Cyril
+GRÉGOIRE Nathan
+JAUJATE OULDKHALA Ikram
+KHAZOUM	Noelle
+KINET Simon
+LAPRAILLE Alexis
+LIBOTTE	Saskia
+MONTALTO Logan
+SERVAIS	Quentin
+VOLONT Sébastien
+WAETERMANS Arnaud
