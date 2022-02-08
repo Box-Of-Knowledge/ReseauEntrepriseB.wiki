@@ -31,13 +31,13 @@ Poids = 5h
 
 Poids = 5h
 
-- **US- 6** : `Gérer son profil` : En tant qu'utilisateur connecté, j'ai accès à la gestion de mon profil afin de voir son adresse mail liée au compte, voir ses informations personnelles (Nom, prénom, date de naissance), voir son mot de passe, modifier son mot de passe, supprimer son compte.
+- **US- 6** : `Gérer son profil` : En tant qu'utilisateur connecté, j'ai accès à la gestion de mon profil afin de voir mon adresse mail liée au compte, voir mes informations personnelles (Nom, prénom, date de naissance), voir mon mot de passe, modifier mon mot de passe ainsi que supprimer mon compte.
 
     description : [Lien Trello](https://trello.com/c/lKWiQodI)
 
 Poids = 5h
 
-- **US- 7** : `Faire le RGPD` : En tant que site web où des personnes physiques ont un accès, il se doit d'avoir un règlement, une charte de l'utilisation du site des données de l'utilisateur. Cette RGPD se doit d'être clair, net et précis, sans quiproquo ni erreurs quelconque tout en respectant la loi européenne.
+- **US- 7** : `Faire le RGPD` : En tant que site web auquel des personnes physiques ont un accès, il se doit d'avoir un règlement, une charte de l'utilisation du site des données de l'utilisateur. Ce RGPD se doit d'être clair, net et précis, sans quiproquo ni erreurs quelconque tout en respectant la loi européenne.
 
     description : [Lien Trello](https://trello.com/c/aDQXO2u2)
 
