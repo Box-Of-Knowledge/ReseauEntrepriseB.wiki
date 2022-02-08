@@ -45,11 +45,6 @@
 * [Architecture et Schémas Backend](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/ArchitectureSchemaBackend)
 * [Architecture et Schémas  DB](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/ArchitectureSchemaDB)
 
-# Testing
-
-* [Tests unitaire](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Tests-unitaire)
-* [Tests d'intégration](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Tests-d'int%C3%A9gration)
-* [Tests End 2 End](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Tests-End-2-End)
 
 # Sécurité
 
