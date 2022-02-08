@@ -81,7 +81,7 @@ Vue est utilisé par les développeurs web pour créer des interfaces utilisateu
 | Component-based Architecture | |
 | Flexibility | |
 
-## Bootstrap 
+## React-Bootstrap 
 
 [--Source 1--](https://skat.tf/pros-cons-bootstrap-web-development/)
 
