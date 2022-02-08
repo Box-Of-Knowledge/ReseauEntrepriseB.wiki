@@ -37,3 +37,14 @@ MongoDB (cela vient de l'anglais "humongous" qui peut être traduit en "énorme"
 | Orienté document | Ne fonctionne pas avec un sytème de table |
 | Excellente performances | Nouveau language a apprendre |
 | Jystème de gestion en JSON |
+
+## PostgreSQL
+PostgreSQL est un systèmes de gestion de base de données relationnelle et objet. C'est un outil libre sous licence BSD qui est premièrement apparu en 1996. Postgres remonte au système de gestion de base de données Ingres qui lui même veut dire INtelligent Graphic RElational System. La base de données est écrite en C.
+
+### Avantages et Inconvénients
+
+| **Avantages**  | **Inconvénients** |
+| ------------- | ------------- |
+| Orienté document | Ne fonctionne pas avec un sytème de table |
+| Excellente performances | Nouveau language a apprendre |
+| Jystème de gestion en JSON |
