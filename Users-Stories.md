@@ -7,7 +7,7 @@ me créer un compte afin d'accéder aux formations proposées.
 
 Poids = 5h
 
-- **US- 2** : `Connexion` : ...
+- **US- 2** : `Connexion` : ... 
 
     description : [Lien Trello](https://trello.com/c/JAWaOES8)
 
