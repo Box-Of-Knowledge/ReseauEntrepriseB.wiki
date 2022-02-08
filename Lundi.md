@@ -16,6 +16,7 @@ Une fois que les tâches ont été réparties, nous avons commencé la rédactio
 Plusieurs étudiants ont participé en parallèle à la réunion Proxmox donnée par Monsieur Schalkwijk de 10h15 à 11h10. Des outils de gestion comme Trello, Clockify et Github ont été logiquement choisis comme nos outils technologiques. 
 
 Voici les liens:
+
 https://github.com/ReseauEntrepriseB
 https://clockify.me/shared/6200e203f6a6820429b3b306
 https://trello.com/b/ToYGNezL/box-of-knowledge
