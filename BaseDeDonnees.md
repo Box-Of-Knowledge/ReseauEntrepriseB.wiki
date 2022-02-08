@@ -35,8 +35,8 @@ MongoDB (cela vient de l'anglais "humongous" qui peut être traduit en "énorme"
 | **Avantages**  | **Inconvénients** |
 | ------------- | ------------- |
 | Orienté document | Ne fonctionne pas avec un sytème de table |
-| Excellente performances | Nouveau language a apprendre |
-| Jystème de gestion en JSON |
+| Excellentes performances | Nouveau langage a apprendre |
+| Système de gestion en JSON |
 
 ## PostgreSQL
 PostgreSQL est un systèmes de gestion de base de données relationnelle et objet. C'est un outil libre sous licence BSD qui est premièrement apparu en 1996. Postgres remonte au système de gestion de base de données Ingres qui lui même veut dire INtelligent Graphic RElational System. La base de données est écrite en C.
@@ -46,5 +46,7 @@ PostgreSQL est un systèmes de gestion de base de données relationnelle et obje
 | **Avantages**  | **Inconvénients** |
 | ------------- | ------------- |
 | prise en charge de type de données avancées (JSON, array, paire clé valeur, adresse réseaux, données géométriques, etc) | Ne fonctionne pas avec un sytème de table |
-| Excellente performances | Nouveau language a apprendre |
-| Jystème de gestion en JSON |
+| Excellentes performances du à sa légerté  | Pas le plus rapide |
+| Possibilité de répliquer la base de données et de faire du load balancing | Méthodes d'usage parfois complexe |
+| Intégration dans python en asynchrone |
+| Communauté active et diversifié |  
