@@ -17,9 +17,9 @@ Plusieurs étudiants ont participé en parallèle à la réunion Proxmox donnée
 
 Voici les liens:
 
-https://github.com/ReseauEntrepriseB
-https://clockify.me/shared/6200e203f6a6820429b3b306
-https://trello.com/b/ToYGNezL/box-of-knowledge
+- https://github.com/ReseauEntrepriseB
+- https://clockify.me/shared/6200e203f6a6820429b3b306
+- https://trello.com/b/ToYGNezL/box-of-knowledge
 
 Nous nous sommes ensuite séparés en trois groupes qui se sont penchés surtrois tâches différentes.
 Le premier a complété et détaillé le Trello en prenant en compte les avis du groupe pour permettre à chacun d’avoir un aperçu rapide des tâches à effectuer.
