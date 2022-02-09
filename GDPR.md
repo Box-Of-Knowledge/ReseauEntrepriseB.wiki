@@ -1,11 +1,11 @@
-# Conditions Générales d'Utilisation du site Box of Knowledgeet
+# Conditions Générales d'Utilisation du site Box of Knowledge
 ## ARTICLE 1 :  Objet
 
-Les présentes « conditions générales d'utilisation » ont pour objet l'encadrement juridique de l’utilisation du site Box of Knowledgeet de ses services.
+Les présentes « conditions générales d'utilisation » ont pour objet l'encadrement juridique de l’utilisation du site Box of Knowledge de ses services.
 
 Ce contrat est conclu entre :
 
-Le gérant du site internet, ci-après désigné Box of Knownlegde,
+Le gérant du site internet, ci-après désigné Box of Knowledge,
 
 Toute personne physique ou morale souhaitant accéder au site et à ses services, ci-après appelé « l’Utilisateur ».
 
@@ -15,15 +15,15 @@ Les conditions générales d'utilisation doivent être acceptées par tout Utili
 ## Article 2 : mentions légales
 
 Pour les personnes morales :
-Le site Box of Knowledgeest édité par la société boxof2022 SPRL
+Le site Box of Knowledge est édité par la société boxof2022 SPRL
 A voir pour les mentions légales
 
 
 ## Article 3 : Accès aux services
 
-L'utilisateur du site Box of Knowlegdea accès aux services suivants :
+L'utilisateur du site Box of Knowlegde a accès aux services suivants :
 
-* Site Web et Site vitrine de Box of Knowlegde
+* Site Web de Box of Knowlegde
 
 * S'inscrire et se connecter sur le site
 
@@ -37,7 +37,7 @@ Tout Utilisateur ayant accès à internet peut accéder gratuitement
 et depuis n’importe où au site. Les frais supportés par l’Utilisateur pour y accéder
 (connexion internet, matériel informatique, etc.) ne sont pas à la charge de l’Éditeur.
 
-Les services suivants ne sont pas accessibles pour l’Utilisateur que s’il est membre du site (c’est-à-dire qu’il est identifié à l’aide de ses identifiants de connexion) :
+Les services suivants sont accessibles pour l’Utilisateur que s’il est membre du site (c’est-à-dire qu’il est identifié à l’aide de ses identifiants de connexion) :
                         
                             
 * S'inscrire à une formation
@@ -51,14 +51,15 @@ Les services suivants ne sont pas accessibles pour l’Utilisateur que s’il es
 
 L'utilisateur est responsable des risques liés à l'utilisation de son identifiant de connexion et de son mot de passe.
 Le mot de passe de l'utilisateur doit rester secret. En cas de divulgation de mot de passe, Box of Knowledge décline toute responsabilité.
-L'utilisateur assime l'entière responsabilité de l'utilisation qu'il faut des informations et contenus présents sur le site Box of Knowledge.
-Toute usage du service par l'utilisateur ayant directement ou indirectement pour conséquence des dommages doit faire l'objet d'une indémnisation
+L'utilisateur assume l'entière responsabilité de l'utilisation qu'il faut des informations et contenus présents sur le site Box of Knowledge.
+Toute usage du service par l'utilisateur ayant directement ou indirectement pour conséquence des dommages doit faire l'objet d'une indemnisation
 au profit de Box of Knowledge.
+
 Le site permet aux membres de :
                         
 * Voir et assister à des formation
 * Acheter des formations qualifiantes
-* Retenir un compte paypal ou un numéro de carte bancaire
+* Retenir un compte PayPal ou un numéro de carte bancaire
 * Avoir un historique de commandes et un historique 
 * Laisser des commentaires pour les formations, des avis
                         
@@ -66,7 +67,7 @@ Le site permet aux membres de :
 Le membre s'engage à tenir des propos respectueux des autres et de la loi et accepte que ces publications soient modérées ou refusées
 par Box of Knowledge, sans obligation de justification.
 En publiant sur le site, l'utilisateur cède à la société éditrice le droit non exclusif et gratuit de représenter, reproduire, adapter,
-modifier, diffuser et distribuer sa publication, directement ou par un tier autorisé.
+modifier, diffuser et distribuer sa publication, directement ou par un tiers autorisé.
 Box of Knowledge s'engage toutefois à citer le membre en cas d'utilisation de sa publication
 
 
@@ -74,8 +75,8 @@ Box of Knowledge s'engage toutefois à citer le membre en cas d'utilisation de s
 
 Tout dysfonctionnement du serveur ou du réseau ne peut engager la responsabilité de Box of Knowledge
 De même, la responsabilité du site ne peut être engagée en cas de force majeure ou du fait imprévisible et insurmontable d'un tiers.
-Le site Box of Knowledge s'engage à mettre en oeuvre tous les moyens nécessaires pour garantir la sécurité et la confidentialité des données. Toutefois, il n'apporte pas une garantie sécurité totale.
-Box of Knowledge se réserve le faculté d'une non-garantie de la fiabilté des sources, bien que les informations diffusées sur le site soient réputées fiables
+Le site Box of Knowledge s'engage à mettre en œuvre tous les moyens nécessaires pour garantir la sécurité et la confidentialité des données. Toutefois, il n'apporte pas une garantie sécurité totale.
+Box of Knowledge se réserve le faculté d'une non-garantie de la fiabilité des sources, bien que les informations diffusées sur le site soient réputées fiables
 
 
 ## Article 6 : Propriété intellectuelle
@@ -108,12 +109,12 @@ Les domaines vers lesquels mènent les liens hypertextes présents sur le site n
 Il est possible pour un tiers de créer un lien vers une page du site Box of Knowledge sans autorisation expresse de l’éditeur.
 
 
-## Article 9 : Liens hypertextes
+## Article 9 : Clauses des conditions générales d'utilisation
 
 Le site Box of Knowledge se réserve le droit de modifier les clauses de ces conditions générales d’utilisation à tout moment et sans justification.
 
 
-## Article 10 : Liens hypertextes
+## Article 10 : Les contrats
 
 La durée du présent contrat est indéterminée. Le contrat produit ses effets à l'égard de l'Utilisateur à compter du début de l’utilisation du service.
 
