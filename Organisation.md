@@ -48,3 +48,20 @@ Chaque membre du groupe a choisi lors du début du projet d'être responsable de
   * Il s'assure que tout le monde ait bien rempli la TimeSheet journalière (Clockify), qu'elle soit cohérente vis-à-vis du travail réellement effectué et l'envoi par email aux professeurs encadrant le projet à la fin de chaque journée.
 * Responsable photo
   * Il serait bien d'avoir des photos pour illustrer le rapport final. Cette année étant particulière, ce seront peut-être des capture d'écran lors de vos réunions, lors des différentes collaborations ou lors des moments de pause.
+
+## Description des différents rôles
+
+* L'animateur
+  * Il anime les discussions et s'assure que chaque membre de l'équipe s'exprime.
+* Le gardien du temps
+  * Il veille au respect du timing et il attire l'attention sur le risque de prendre du retard.
+* Le scribe
+  * Il note de manière lisible les idées importantes, les questions et les schémas qui émergent lors des discussions.
+* Le secrétaire
+  * Il prend des notes durant les réunions, il produit une synthèse des éléments importants, il archive les décisions prises pour la poursuite du travail et il veille à ce que tous les membres de l'équipe y aient accès.
+* Le porte-parole
+  * Il présente les résultats de manière synthétique, complète et efficace sans donner son propre point de vue, mais en respectant au mieux l'avis collégial de l'équipe.
+*  Le chargé de communication avec l'autre groupe
+  * Il fait une synthèse de ce qui semble utile à partager avec l'autre groupe (une liste de questions par exemple).
+* Le chargé de la liste des choses à faire
+  * Il rédige une liste avec toutes les choses qu'il reste à faire.
