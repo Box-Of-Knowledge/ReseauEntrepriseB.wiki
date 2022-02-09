@@ -9,3 +9,5 @@ Nous avons décidé d'utiliser [Trello](https://trello.com/invite/b/ToYGNezL/540
 Nous utilisons Clockify comme gestionnaire de temps. Nous pouvons encoder facilement le nombres d'heures et ce sur quoi nous avons travaillé. 
 
 # Proxmox : 
+Proxmox est un outil de virtualisation basé sur linux. Il offre également une solution de containers.
+Nous l'utilisons pour gérer facilement nos deux serveurs.
