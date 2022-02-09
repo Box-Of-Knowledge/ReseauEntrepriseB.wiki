@@ -7,7 +7,7 @@ me créer un compte afin d'accéder aux formations proposées.
 
 Poids = 5h
 
-- **US- 2** : `Connexion` : Description à ajouter
+- **US- 2** : `Connexion` : En tant qu'utilisateur connecté, je souhaite pouvoir me connecter sur le site Box Of Knowledge afin d'avoir accès à mes différentes formations.
 
     description : [Lien Trello](https://trello.com/c/JAWaOES8)
 
