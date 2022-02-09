@@ -31,6 +31,8 @@ Nous devons également réfléchir à comment nous allons servir les fichiers vi
 
 ## Premier schéma de la base de données WEB :
 
+![](https://i.goopics.net/q71pjb.png)
+
 ## Sécurité
 
 Après la panne du serveur la nuit du premier jour, nous avons réussi à tout relancer et continuer notre travail. Dans un
