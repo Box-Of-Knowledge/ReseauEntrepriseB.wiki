@@ -23,7 +23,7 @@ Voici les liens:
 - https://clockify.me/shared/6200e203f6a6820429b3b306
 - https://trello.com/b/ToYGNezL/box-of-knowledge
 
-Nous nous sommes ensuite séparés en trois groupes qui se sont penchés surtrois tâches différentes.
+Nous nous sommes ensuite séparés en trois groupes qui se sont penchés sur trois tâches différentes.
 Le premier a complété et détaillé le Trello en prenant en compte les avis du groupe pour permettre à chacun d’avoir un aperçu rapide des tâches à effectuer.
 Le deuxième s’est penché sur le site web et ses technologies. Ils ont décidé de travailler en Node JS et React et ont dressé un tableau des possibilités. Le troisième groupe s’est occupé de l’infrastructure et tous ses membres ont réfléchi ensemble pour réaliser le schéma logique et physique de l'agencement des différentes configurations à mettre en place.
 
@@ -35,4 +35,4 @@ Le deuxième s’est penché sur le site web et ses technologies. Ils ont décid
 
 ![](https://i.goopics.net/pg6t2j.png)
 
-Nous avons terminé notre journée par trois réunions successives. Une entre nous pour mettre en commun nos activités. Une avec les professeurs pour leur faire part de notre travail concernant l’infrastructure en prenant notes des corrections à effectuer sur le schéma logique et physique et une dernière avec l’autre groupe pour comparer nos façons de travailler.
+Nous avons terminé notre journée par trois réunions successives. Une entre nous pour mettre en commun nos activités. Une avec les professeurs pour leur faire part de notre travail concernant l’infrastructure en prenant note des corrections à effectuer sur le schéma logique et physique et une dernière avec l’autre groupe pour comparer nos façons de travailler.
