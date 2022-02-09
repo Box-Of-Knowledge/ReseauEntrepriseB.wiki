@@ -1,6 +1,7 @@
 # Secu
 
 - **TT** : Changer les ports par Default: [Lien Trello](https://trello.com/c/6eqoMDm5/42-changer-les-ports-par-default)
+- **TT** : Configuration anti-spam mail: [Lien Trello](https://trello.com/c/e56GSZfD/114-configuration-anti-spam-mail)
 - **TT** : Création de User: [Lien Trello](https://trello.com/c/zzhWw97G/25-création-de-user)
 - **TT** : Désactiver le mode root: [Lien Trello](https://trello.com/c/UL0WEgFT/96-désactiver-le-mode-root)
 - **TT** : Mise en place Antivirus: [Lien Trello](https://trello.com/c/4slCjwE7/79-mise-en-place-antivirus)
@@ -16,7 +17,6 @@
 - **TT** : Schéma réseau logique: [Lien Trello](https://trello.com/c/b5EIXDay/55-schéma-réseau-logique)
 - **TT** : Schéma réseau physique: [Lien Trello](https://trello.com/c/LFUzOD3t/30-schéma-réseau-physique)
 - **TT** : Sécurisation de la base de donnée: [Lien Trello](https://trello.com/c/51hiZuoz/87-sécurisation-bdd)
-- **TT** : configuration anti-spam mail: [Lien Trello](https://trello.com/c/e56GSZfD/114-configuration-anti-spam-mail)
 
 # Site Web
 
@@ -43,12 +43,15 @@
 - **TT** : Création d'un DHCP: [Lien Trello](https://trello.com/c/9NMwWuvS/100-création-dun-dhcp)
 - **TT** : Création d'une pool d'
   addressage: [Lien Trello](https://trello.com/c/qzhuG7GT/104-création-dune-pool-daddressage)
-- **TT** : Création script automatisé pour sécurisation serveur: [Lien Trello](https://trello.com/c/q5TwD9E9)
+- **TT** : Création script automatisé pour le monitoring: [Lien Trello](https://trello.com/c/q5TwD9E9)
+- **TT** : Config dovecot: [Lien Trello](https://trello.com/c/kJpj9WJs)
+- **TT** : Config postfix: [Lien Trello](https://trello.com/c/pZQ5OLkB)
 - **TT** : Connectivité à internet: [Lien Trello](https://trello.com/c/RPzuyRk3/105-connectivité-à-internet)
 - **TT** : Connectivité entre VM: [Lien Trello](https://trello.com/c/YbAqgcAO)
 - **TT** : Définir profils utilisateurs Proxmox: [Lien Trello](https://trello.com/c/BWJK7PCB)
 - **TT** : Définir utilisateur
   Proxmox: [Lien Trello](https://trello.com/c/BWJK7PCB/94-définir-profils-utilisateurs-proxmox)
+- **TT** : Déploiement Web Docker: [Lien Trello](https://trello.com/c/VfElE9U0)
 - **TT** : Docker dans Proxmox: [Lien Trello](https://trello.com/b/ToYGNezL/box-of-knowledge)
 - **TT** : Installation VM window: [Lien Trello](https://trello.com/c/93bz6QFj/95-installation-vm-window)
 - **TT** : Mise en place de switch: [Lien Trello](https://trello.com/c/7YIPvBEM/103-mise-en-place-de-switch)
@@ -57,3 +60,4 @@
 - **TT** : Mise en place Reverse proxy: [Lien Trello](https://trello.com/c/aySo7rk3/19-mise-en-place-reverse-proxy)
 - **TT** : Monitoring: [Lien Trello](https://trello.com/c/N1yozTNX/33-monitoring)
 - **TT** : Relais SMTP: [Lien Trello](https://trello.com/c/bCW5vsmz/17-relais-smtp)
+- **TT** : Syslog: [Lien Trello](https://trello.com/c/xhp3L826)
