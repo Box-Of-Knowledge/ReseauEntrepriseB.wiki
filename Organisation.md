@@ -86,5 +86,5 @@ Nous avons rapidement divisé la quantité de travail en différents groupes. L'
   * S'occupe de compléter le Trello et le Github en fonction des différentes tâches a réaliser et terminer pour que les outils de travails soient constamment à jour. Ajouts des tâches à réaliser, valider les tâches terminées, etc... 
   * S'occupe de prendre des notes dans les différents groupes durant la journée et de rédiger les rapports journaliers.
 
-* La partie Mail
+* La partie Admin
   * S'occupe de la création des différents services que le groupe a besoin.
