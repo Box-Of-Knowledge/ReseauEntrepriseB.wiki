@@ -13,13 +13,13 @@ Poids = 5h
 
 Poids = 5h
 
-- **US- 3** : `Assister à une formation` : Description à ajouter
+- **US- 3** : `Assister à une formation` : En tant qu'utilisateur connecté, je souhaite pouvoir m'inscrire à une formation afin d'y assister.
 
     description : [Lien Trello](https://trello.com/c/9p3YZcAe)
 
 Poids = 3h
 
-- **US- 4** : `Mettre une formation en ligne` : Description à ajouter
+- **US- 4** : `Mettre une formation en ligne` : En cas de connexion en tant que formateur, l'utilisateur du site a accès à : Une fenêtre lui permettant de rajouter une formation en ligne. Dans cette fenëtre : La possibilité de choisir un titre. La possibilité d'upload une formation.
 
     description : [Lien Trello](https://trello.com/c/tdg0Diiv)
 
