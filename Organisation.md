@@ -71,3 +71,20 @@ Chaque membre du groupe a choisi lors du début du projet d'être responsable de
 
 * **Le chargé de la liste des choses à faire**
   * Il rédige une liste avec toutes les choses qu'il reste à faire.
+
+
+## Fonctionnement du groupe Box Of Knowledge
+
+Nous avons rapidement divisé la quantité de travail en différents groupes. L'organisation s'est fait plutôt naturellement et 4 groupes principaux se sont créé.
+* La partie Web
+  * S'occupe de la création du site internet du groupe Box Of Knowledge.
+
+* La partie Sécurité
+  * S'occupe de faire fonctionner les différents serveurs correctement.
+
+* La partie Administrative
+  * S'occupe de compléter le Trello et le Github en fonction des différentes tâches a réaliser et terminer pour que les outils de travails soient constamment à jour. Ajouts des tâches à réaliser, valider les tâches terminées, etc... 
+  * S'occupe de prendre des notes dans les différents groupes durant la journée et de rédiger les rapports journaliers.
+
+* La partie Mail
+  * S'occupe de la création des différents services que le groupe a besoin.
