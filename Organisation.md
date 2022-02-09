@@ -25,3 +25,26 @@ Chaque membre du groupe a choisi lors du début du projet d'être responsable de
 | Le chargé de la liste des choses à faire                     |   | Louis Bauchau          | Nathan Grégoire  |                   |                  |                  |
 |                                                              |   |                        |                  |                   |                  |                  |
 | Coordinateur                                                 |   | Geoffrey Brogniet      |                  |                   |                  |                  |
+
+
+## Description des différents responsables
+
+* Responsable de la sécurité
+  * Son but est de superviser tous les aspects liés à la sécurité des systèmes et du réseau (entre autre les firewall, anti-virus, etc...).
+* Responsable mail
+  * Supervise l'infrastructure mail (service de messagerie, trafic mail, relais smtp, spam).
+* Responsable des services accessibles depuis internet
+* Responsable ressources informatiques
+  * Il veille à l'installation et la configuration des serveurs (LDAP, policies, file sharing, serveur de mise à jour).
+* Responsable des rapports
+  * Il est responsable des rapports d'activités quotidiens. Il vérifie également que les informations sur chaque tâche effectuée par le groupe sont consignées, en vue du dossier à remettre en fin de projet.
+* Assistant coordinateur de projet
+  * Il assiste le coordinateur de projet
+* Gestionnaire du temps
+  * Il rappelle aux membres du groupe les délais que vous avez planifiés ensemble. Il veille au suivi des délais des tâches et à la terminaison dans les délais.
+* Responsable de la bonne collaboration entre deux groupes
+  * Il veille à ce que les discussions entre le groupe A-LED et notre groupe (Box Of Knowledge) se déroulent bien et que toutes les informations nécessaire sont transmise. 
+* Responsable timesheet
+  * Il s'assure que tout le monde ait bien rempli la TimeSheet journalière (Clockify), qu'elle soit cohérente vis-à-vis du travail réellement effectué et l'envoi par email aux professeurs encadrant le projet à la fin de chaque journée.
+* Responsable photo
+  * Il serait bien d'avoir des photos pour illustrer le rapport final. Cette année étant particulière, ce seront peut-être des capture d'écran lors de vos réunions, lors des différentes collaborations ou lors des moments de pause.
