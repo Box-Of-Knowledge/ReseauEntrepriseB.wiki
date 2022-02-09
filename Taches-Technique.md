@@ -16,6 +16,7 @@
 - **TT** : Schéma réseau logique: [Lien Trello](https://trello.com/c/b5EIXDay/55-schéma-réseau-logique)
 - **TT** : Schéma réseau physique: [Lien Trello](https://trello.com/c/LFUzOD3t/30-schéma-réseau-physique)
 - **TT** : Sécurisation de la base de donnée: [Lien Trello](https://trello.com/c/51hiZuoz/87-sécurisation-bdd)
+- **TT** : configuration anti-spam mail: [Lien Trello](https://trello.com/c/e56GSZfD/114-configuration-anti-spam-mail)
 
 # Site Web
 
