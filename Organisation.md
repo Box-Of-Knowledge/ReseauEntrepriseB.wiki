@@ -75,7 +75,7 @@ Chaque membre du groupe a choisi lors du début du projet d'être responsable de
 
 ## Fonctionnement du groupe Box Of Knowledge
 
-Nous avons rapidement divisé la quantité de travail en différents groupes. L'organisation s'est fait plutôt naturellement et 4 groupes principaux se sont créé.
+Nous avons rapidement divisé la quantité de travail en différents groupes. L'organisation s'est fait plutôt naturellement et 4 groupes principaux de 3 à 6 personnes se sont créé.
 * La partie Web
   * S'occupe de la création du site internet du groupe Box Of Knowledge.
 
