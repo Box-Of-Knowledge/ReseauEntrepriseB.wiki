@@ -1,5 +1,5 @@
 # Organisation API
-Dans cette section, on regroupera les différentes fonctionnalités nécessaires sur l'API
+Dans cette section, on regroupera les différentes fonctionnalités nécessaires sur l'API.
 
 
 | Methode | Path       | Description                        |
