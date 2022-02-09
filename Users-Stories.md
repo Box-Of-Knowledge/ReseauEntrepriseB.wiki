@@ -19,14 +19,14 @@ Poids = 5h
 
 Poids = 3h
 
-- **US- 4** : `Mettre une formation en ligne` : En cas de connexion en tant que formateur, l'utilisateur du site a accès à : Une fenêtre lui permettant de rajouter une formation en ligne. Dans cette fenëtre : La possibilité de choisir un titre. La possibilité d'upload une formation.
+- **US- 4** : `Mettre une formation en ligne` : En cas de connexion en tant que formateur, l'utilisateur du site a accès à : une fenêtre lui permettant de rajouter une formation en ligne. Dans cette fenêtre : la possibilité de choisir un titre. La possibilité d'upload une formation.
 
     description : [Lien Trello](https://trello.com/c/tdg0Diiv)
 
 Poids = 3h
 
 ## Importance : Elevée
-- **US- 5** : `Modification d'une formation` : En tant que formateur connecté, je souhaite pouvoir modifier une formation mise en ligne à partir de la page listant les formations disponible afin de pouvoir la modifier en cas d'erreur ou de mise à jour de celle-ci.
+- **US- 5** : `Modification d'une formation` : En tant que formateur connecté, je souhaite pouvoir modifier une formation mise en ligne à partir de la page listant les formations disponibles afin de pouvoir la modifier en cas d'erreur ou de mise à jour de celle-ci.
 
     description : [Lien Trello](https://trello.com/c/Ztj5OpJS)
 
