@@ -1,3 +1,7 @@
+## Répartition des rôles et responsabilités de chacun 
+
+Chaque membre du groupe a choisi lors du début du projet d'être responsable de l'une ou plusieurs parties. Nous avons également choisi les rôles que nous voulions avoir.
+
 |                    **_Les responsables_**                    |   | **_Responsable_**      | **_Etudiant 1_** | **_Etudiant 2_**  | **_Etudiant 3_** | **_Etudiant 4_** |
 |:------------------------------------------------------------:|---|------------------------|------------------|-------------------|------------------|------------------|
 | Responsable de la sécurité                                   |   | Jaujate Ikram          | Daxhelet Nicolas | Ben-Tahri Merwane | Louis Bauchau    |                  |
