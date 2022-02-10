@@ -80,3 +80,27 @@ nous a permis d’y voir plus clair sur les raisons éventuelles de ces pannes d
 Pour conclure, cette journée aura été dure car notre rythme a été brisé par un nombre important de problèmes avec les
 serveurs, crash et problèmes de mises à jour entre autres. Malgré tout, le groupe reste satisfait du travail accompli et
 pars confiant pour le reste de la semaine.
+
+# TimeSheet
+
+![](https://i.goopics.net/k446su.jpg)
+
+![](https://i.goopics.net/ixiyo1.jpg)
+
+![](https://i.goopics.net/mhb15s.jpg)
+
+![](https://i.goopics.net/er1q8z.jpg)
+
+![](https://i.goopics.net/3vjkrc.jpg)
+
+![](https://i.goopics.net/lpys7d.jpg)
+
+![](https://i.goopics.net/47kby4.jpg)
+
+![](https://i.goopics.net/76hdjt.jpg)
+
+![](https://i.goopics.net/flhs37.jpg)
+
+![](https://i.goopics.net/2lkjn1.jpg)
+
+![](https://i.goopics.net/6i7agu.jpg)
