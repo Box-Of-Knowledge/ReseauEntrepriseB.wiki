@@ -42,3 +42,25 @@ then
     mv ressources.log ressources.old
 fi
 ```
+
+# Description ressource script
+
+Ce script permet de récupérer les données et pouvoir monitorer les différents serveurs que nous utilisons.
+
+## La première partie s'occupe du CPU des serveurs.
+Nous récupérons les informations du CPU pour connaitre le pourcentage de CPU utilisé et non utilisé.
+
+## La seconde partie s'occupe de la mémoire des serveurs.
+Nous récupérons les informations de la mémoire des serveurs pour connaitre le pourcentage d'utilisation.
+
+## La 3ème partie s'occupe du swap.
+Nous récupérons les informations swap des serveurs ainsi que le pourcentage de swap utilisé et total pour connaitre le pourcentage d'utilisation.
+
+## Nettoyage
+Permets de supprimer les fichiers qui ont été stocké temporairement et qui ont été utilisés avant.
+
+## Affichage
+Permets d'afficher correctement et clairement les données dans les logs.
+
+## Archivage
+Un nombre de ligne maximale dans les logs a été défini ce qui permet de ne pas surcharger et que tout reste claire.
