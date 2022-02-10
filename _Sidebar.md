@@ -49,7 +49,7 @@
 * [Sécurisation](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/S%C3%A9curisation)
 * [GDPR](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/GDPR)
 * [Pare-Feu Proxmox](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Pare-Feu-Proxmox)
-* [Résolution de problème](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Fix-rescue)
+* [Résolution de problème](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Résolution-de-probleme)
 
 # Installation
 
