@@ -7,7 +7,7 @@
 
 ```ps1
 #Store the data from usersBox.csv in the $ADUsers variable
-$ADUsers = Import-csv C:\Users\Administrator\Desktop\ usersBox.csv
+$ADUsers = Import-csv C:\Users\Administrator\Desktop\usersBox.csv
 
 
 foreach ($User in $ADUsers)
