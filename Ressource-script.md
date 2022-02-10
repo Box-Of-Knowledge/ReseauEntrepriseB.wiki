@@ -63,4 +63,4 @@ Permets de supprimer les fichiers qui ont été stocké temporairement et qui on
 Permets d'afficher correctement et clairement les données dans les logs.
 
 ## Archivage
-Un nombre de ligne maximale dans les logs a été défini ce qui permet de ne pas surcharger et que tout reste claire.
+Un nombre de ligne maximale dans les logs a été défini ce qui permet de ne pas surcharger et que tout reste claire et lisible.
