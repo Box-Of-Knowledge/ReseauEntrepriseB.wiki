@@ -6,7 +6,6 @@
 # Projet
 
 * [Présentation du projet](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Home)
-* [Solutions alternative](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Solutions-alternative)
 * [Outil](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Outils)
 
 # Backlog
