@@ -12,6 +12,7 @@
 
 * [Users Stories](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Users-Stories)
 * [Tâches techniques](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Taches-Technique)
+* [Tâches non techniques](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Taches-Non-Technique)
 * [API](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/API)
 
 # Sprints
