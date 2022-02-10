@@ -36,3 +36,23 @@ Le deuxième s’est penché sur le site web et ses technologies. Ils ont décid
 ![](https://i.goopics.net/pg6t2j.png)
 
 Nous avons terminé notre journée par trois réunions successives. Une entre nous pour mettre en commun nos activités. Une avec les professeurs pour leur faire part de notre travail concernant l’infrastructure en prenant note des corrections à effectuer sur le schéma logique et physique et une dernière avec l’autre groupe pour comparer nos façons de travailler.
+
+# TimeSheet
+
+![](https://i.goopics.net/3v4isq.jpg)
+
+![](https://i.goopics.net/9taluf.jpg)
+
+![](https://i.goopics.net/7k2jan.jpg)
+
+![](https://i.goopics.net/541k58.jpg)
+
+![](https://i.goopics.net/fy24ew.jpg)
+
+![](https://i.goopics.net/6bfx2k.jpg)
+
+![](https://i.goopics.net/29c63d.jpg)
+
+![](https://i.goopics.net/o6tc2u.jpg)
+
+![](https://i.goopics.net/tjjo42.jpg)
