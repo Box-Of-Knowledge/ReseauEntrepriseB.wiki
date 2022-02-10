@@ -51,7 +51,7 @@
 
 * [Monitoring](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Monitoring)
 * [NTP](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/NTP)
-* [Ressource script](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Ressource-script)
+* [Domain Controller](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Domain-Controller)
 
 # Sécurité
 
