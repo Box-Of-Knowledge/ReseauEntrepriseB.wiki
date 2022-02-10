@@ -6,7 +6,6 @@
 # Projet
 
 * [Présentation du projet](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Home)
-* [Maquettes](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Maquettes)
 * [Solutions alternative](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Solutions-alternative)
 * [Outil](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Outils)
 
