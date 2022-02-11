@@ -5,6 +5,7 @@
 ### Active Directory
 Étant donné le besoin d'une base de données qui centralise les informations sur les utilisateurs et les ressources du domaine, nous avons mis en place un Active Directory. Les utilisateurs de l'AD sont créés et groupés grâce à l'utilisation d'un script comme celui-ci dessous.
 
+
 ```ps1
 #Store the data from usersBox.csv in the $ADUsers variable
 $ADUsers = Import-csv C:\Users\Administrator\Desktop\usersBox.csv
@@ -62,7 +63,19 @@ foreach ($User in $ADUsers)
 	}
 }
 ```
-Nous avons utilisé les GPO afin de déployer certaines configurations tels que le serveur NTP à utiliser.
+En plus de cela, chaque membre créer sera ajouter à un des 6 groupes parmi lesquels on retrouve : ADMINISTRATIF, DIRECTION, INVITES, IT, SECRETARIAT, WEB.
+
+Le compte BoxOfAdmin est un membre du groupe IT de type Domain admin, ceci permet à l'IT d'avoir plus de droit que les autres, mais pas tous sauf le compte BofOfAdmin qui lui en l'occurrence à les droits Administrator. Ce compte est utilisé comme compte commun par tous les IT.
+
+> Ont accès en lecture et écriture à tous les dossiers partagés.
+
+De plus, chaque utilisateur, sauf les invités, possède son home directory.
+
+![homedir](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/blob/main/Images/homedir.PNG)
+
+
+
+> Nous avons utilisé les GPO afin de déployer certaines configurations tels que le serveur NTP à utiliser.
 
 ### DNS
 
