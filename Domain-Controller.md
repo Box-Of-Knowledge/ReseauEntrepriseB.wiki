@@ -77,6 +77,10 @@ De plus, chaque utilisateur, sauf les invités, possède son home directory.
 
 > Nous avons utilisé les GPO afin de déployer certaines configurations tels que le serveur NTP à utiliser.
 
+### Replication AD
+
+Les deux DC sont répliquer automatiquement du fait qu'il se trouve dans le même domaine malgré qu'il s'agit de deux sites distant (Canada et France). Nous avons pu réaliser ceci à l'aide du tunnel IPSec qui a permis de relier de réseau des deux sites entre eux de manière sécurisée.
+
 ### DNS
 
 Lors de la promotion de notre serveur en tant que Domain Controller, il fait aussi office de serveur DNS interne.
