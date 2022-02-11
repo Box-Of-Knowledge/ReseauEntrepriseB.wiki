@@ -50,7 +50,7 @@
 # Autre Services
 
 * [Monitoring](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Monitoring)
-* [NTP](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/NTP)
+* [NTP](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/NTP-(Network-Time-Protocol))
 * [Domain Controller](https://github.com/Box-Of-Knowledge/ReseauEntrepriseB/wiki/Domain-Controller)
 
 # Sécurité
